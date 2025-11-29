@@ -1,4 +1,4 @@
-- [Sobre o Projeto](Sobre-O-Projeto)
-- [Visão do Projeto](Visao-Do-Projeto)
-- [Documentação Técnica do Projeto](Documentacao-Tecnica-Do-Projeto)
-- [Manual de Utilização para Usuários Contemplados](Manual-De-Utilizacao-Para-Usuarios-Contemplados)
+🧭 [[Sobre o Projeto]]  
+🔎 [[Visão do Projeto]]  
+⚙️ [[Documentação Técnica do Projeto]]  
+📗 [[Manual de Utilização para Usuários Contemplados]]  

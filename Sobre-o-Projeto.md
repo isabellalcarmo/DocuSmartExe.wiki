@@ -1,8 +1,6 @@
-# 📖 Sobre o Projeto
-
 O **DocuSmart** é uma aplicação de desktop projetada para a **organização e classificação automática de arquivos digitais** com base em seu conteúdo. O projeto visa solucionar a desordem digital enfrentada por profissionais e usuários domésticos, automatizando o processo de triagem e arquivamento de documentos.
 
-## Principais Funcionalidades
+## ⚙️ Principais Funcionalidades
 
 * **Classificação com IA**: Utiliza tanto um modelo de IA local para garantir privacidade e rapidez quanto a API do Google Gemini para análises de maior complexidade e acurácia.
 * **Suporte a Múltiplos Formatos**: Realiza a extração de conteúdo de arquivos PDF, documentos do Office e imagens.

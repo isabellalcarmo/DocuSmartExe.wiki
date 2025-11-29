@@ -4,11 +4,7 @@ Bem-vindo à Wiki! Aqui você encontra toda a documentação organizada para fac
 
 ## 📚 Índice
 
-- [Visão Geral](Visao-Geral)
-- [Guia de Instalação](Guia/Instalacao)
-- [Configuração](Guia/Configuracao)
-- [Guia de Uso](Guia/Uso)
-- [Arquitetura do Sistema](Arquitetura)
-- [API & Endpoints](API)
-- [Contribuição](Contribuindo)
-- [FAQ](FAQ)
+- [Sobre o Projeto](Sobre-O-Projeto)
+- [Visão do Projeto](Visao-Do-Projeto)
+- [Documentação Técnica do Projeto](Documentacao-Tecnica-Do-Projeto)
+- [Manual de Utilização para Usuários Contemplados](Manual-De-Utilizacao-Para-Usuarios-Contemplados)

@@ -1,4 +1,4 @@
-Esta seção contém cenários que orientam o projeto, uso e evolução do DocuSmart. Os cenários positivos expressam a intenção da ferramenta, enquanto os negativos expõem limitações conhecidas e esperadas, ajudando a balizar as expectativas de uso.
+Esta seção contém cenários que orientam o projeto, uso e evolução do **DocuSmart**. Os cenários positivos expressam a intenção da ferramenta, enquanto os negativos expõem limitações conhecidas e esperadas, ajudando a balizar as expectativas de uso.
 
 ## Cenários Positivos (Uso Esperado)
 
